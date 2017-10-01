@@ -1,21 +1,21 @@
-#Authorizations
+# Authorizations
 
-##Google Authentication
+## Google Authentication
 
-##Reference Link Code
+## Reference Link Code
 
-#Registration
+# Registration
 
-##Account Creation
+## Account Creation
 
-##Detail Confirmation
+## Detail Confirmation
 
-#Voting Portal
+# Voting Portal
 
-##Landing Page
+## Landing Page
 
-##Account Profile
+## Account Profile
 
-##Ballots
+## Ballots
 
-###Ballot Submission
+### Ballot Submission
